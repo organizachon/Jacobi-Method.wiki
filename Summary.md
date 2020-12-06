@@ -35,6 +35,7 @@ Isolando o <img src="https://latex.codecogs.com/svg.latex?\inline&space;x" title
 
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;x^{(k&plus;1)}&space;=&space;D^{-1}(b&space;-&space;Rx^{k})" title="x^{(k+1)} = D^{-1}(b - Rx^{k})" />
 
+E essa é a equação utilizada pelo método, onde substitui-se <img src="https://latex.codecogs.com/svg.latex?\inline&space;x" title="x" /> repetidamente para obter resultados cada vez mais aproximados.
 
 ## Convergência
 
