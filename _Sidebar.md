@@ -1,4 +1,4 @@
-# Jacobi
+# Gauss-Jacobi Method
 
 * [Home][home]
    * [System Specifications][sys]
