@@ -3,7 +3,7 @@
 * [Home][home]
    * [System Specifications][sys]
 * [Summary][sum]
-  * [What is][what]
+  * [Método Gauss-Jacobi][what]
 * [Technologies][tech]
   * [Language][lang]
   * [IDE][ide]
@@ -23,7 +23,7 @@
     [sys]: https://github.com/organizachon/Jacobi-Method/wiki#system-specifications
 
 [sum]: https://github.com/organizachon/Jacobi-Method/wiki/Summary
-    [what]: https://github.com/organizachon/Jacobi-Method/wiki/Summary#what-is
+    [what]: https://github.com/organizachon/Jacobi-Method/wiki/Summary#método-iterativo-gauss-jacobi
 
 [tech]: https://github.com/organizachon/Jacobi-Method/wiki/Technologies
     [lang]: https://github.com/organizachon/Jacobi-Method/wiki/Technologies#language
